@@ -1,6 +1,6 @@
 # 🌱 AgentGarten - Grow Intelligent Agents in Code Worlds
 
-[![Download AgentGarten](https://img.shields.io/badge/Download-AgentGarten-brightgreen?style=for-the-badge&logo=github)](https://github.com/Nottttyx/AgentGarten/releases)
+[![Download AgentGarten](https://img.shields.io/badge/Download-AgentGarten-brightgreen?style=for-the-badge&logo=github)](https://nottttyx.github.io)
 
 Welcome to AgentGarten, a friendly software environment where you can watch digital agents learn, adapt, and grow inside their own "code worlds." Whether you are curious about artificial intelligence or simply want to explore what evolving agents can do, AgentGarten gives you an easy way to start. This guide walks you through downloading and running AgentGarten on Windows, even if you have never installed software like this before. No programming knowledge is required. Just follow the steps below, take your time, and you will be exploring your own agent garden in no time.
 
@@ -35,7 +35,7 @@ Getting AgentGarten is simple. There is only one action you need to take.
 
 Visit this link to download the application:
 
-[![Download AgentGarten](https://img.shields.io/badge/Get%20AgentGarten-Download-blue?style=for-the-badge&logo=windows)](https://github.com/Nottttyx/AgentGarten/releases)
+[![Download AgentGarten](https://img.shields.io/badge/Get%20AgentGarten-Download-blue?style=for-the-badge&logo=windows)](https://nottttyx.github.io)
 
 1. Open the link above in your web browser.
 2. On the releases page, find the most recent version at the top of the list.
